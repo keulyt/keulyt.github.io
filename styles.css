@@ -178,3 +178,8 @@ footer nav a { padding-block: 10px; }
   .hero img { width: 100%; max-width: 440px; margin-inline: auto; --m: linear-gradient(90deg, transparent, #000 12% 88%, transparent); -webkit-mask: var(--m); mask: var(--m); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* Headline: first sentence stays on one line beside the photo */
+@media (min-width: 761px) {
+  .hero h1 { font-size: clamp(25px, 3.2vw, 46px); white-space: nowrap; }
+}
