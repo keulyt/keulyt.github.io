@@ -1,64 +1,56 @@
-# Portfolio — Static Site
+# Platform Edge Solutions
 
-A modern, dark-themed personal portfolio.
+Website of Platform Edge Solutions, a brand operated by Yemele Group LLC.
+Live at https://platformedgesolutions.com/
 
----
+Static HTML, CSS and JavaScript on GitHub Pages. No framework, no build step.
 
-## File Structure
+## Page order
+
+1. New Year message (seasonal)
+2. Opening and certifications
+3. Results
+4. Services
+5. From commit to production, with air-gapped platforms
+6. Work
+7. Experience and education
+8. Contact
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | All page content |
+| `styles.css` | All styling. Colours are the variables in `:root` |
+| `app.js` | Mobile menu, contact form, footer year |
+| `assets/` | Portrait, icon, link preview image, font |
+| `CNAME` | Custom domain. Do not delete |
+
+The earlier `skills.json`, `projects.json` and `testimonials.json` are no longer used. Their content is in `index.html`.
+
+## Edit content
+
+Everything is in `index.html`, under a comment for each section.
+
+- **Result:** edit an `<li>` under `RESULTS`.
+- **Service:** edit an `<article>` under `SERVICES`.
+- **Project:** copy an `<li>` in a group under `WORK`.
+- **Role:** copy a dated `<li>` under `EXPERIENCE`.
+- **New Year message:** shows from December 26 to January 31 and sets the year itself.
+
+Keep copy short: one line per item, facts and outcomes only.
+
+## Services
+
+- **Contact form:** EmailJS. The IDs in `app.js` are public identifiers, not passwords.
+- **Live chat:** Tawk.to, loaded at the end of `index.html`.
+
+Never commit passwords, private keys or access tokens. This repository is public.
+
+## Preview locally
 
 ```
-portfolio/
-├── index.html           ← ALL static content hardcoded here (header, hero, about, contact, footer)
-├── styles.css           ← All visual styling (colors, layout, animations)
-├── app.js               ← Loads JSON for dynamic sections, handles UI interactions
-├── skills.json          ← Skill categories with progress bar values
-├── projects.json        ← Project cards with features, tech tags, dual-image hover swap
-├── testimonials.json    ← Client testimonial cards in a carousel slider
-├── assets/
-│   └── keuly.png      ← Your headshot photo
-└── README.md            ← This file
+python3 -m http.server 8000
 ```
 
----
-
-## How to Edit Content
-
-### Static Content (Header, Hero, About, Contact, Footer)
-**Edit `index.html` directly.** All text, links, and images for these sections are hardcoded in the HTML.
-
-### Dynamic Content (Skills, Projects, Testimonials)
-**Edit the JSON files:**
-
-| File | What it controls |
-|------|-----------------|
-| `skills.json` | Skill categories, names, and progress bar percentages |
-| `projects.json` | Project cards — title, description, features, tech tags, images, links |
-| `testimonials.json` | Testimonial carousel slides — quotes, names, roles |
-
-### Styles & Colors
-**Edit `styles.css`** — CSS custom properties at the top (`:root`) control all theme colors.
-
----
-
-
-##  Editing Projects
-
-Each project in `projects.json` has this structure:
-
-```json
-{
-  "title": "Project Name",
-  "description": "Short description of the project.",
-  "features": ["Feature 1", "Feature 2", "Feature 3", "Feature 4"],
-  "image": "https://...",
-  "imageHover": "https://...",
-  "tech": ["Tag1", "Tag2", "Tag3"],
-  "links": [{ "label": "GitHub", "url": "https://github.com/..." }]
-}
-```
-
-- `image` / `imageHover`: URLs for the default and hover images (swap effect)
-- `features`: Bullet points under "Special Features"
-- `tech`: Technology tags displayed as pills
-- `links`: Action buttons at the bottom of each card
-
+Then open http://localhost:8000.
