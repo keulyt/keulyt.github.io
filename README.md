@@ -21,6 +21,7 @@ Static HTML, CSS and JavaScript on GitHub Pages. No framework, no build step.
 | File | Purpose |
 |------|---------|
 | `index.html` | All page content |
+| `privacy.html`, `terms.html` | Legal pages. Update them if the form, chat or hosting changes |
 | `styles.css` | All styling. Colours are the variables in `:root` |
 | `app.js` | Mobile menu, New Year fireworks, contact form, footer year |
 | `assets/` | Portrait, icon, link preview image, font |
