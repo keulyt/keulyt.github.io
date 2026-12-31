@@ -43,7 +43,7 @@ Keep copy short: one line per item, facts and outcomes only.
 
 ## Services
 
-- **Contact form:** EmailJS. The IDs in `app.js` are public identifiers, not passwords.
+- **Contact form:** EmailJS. The IDs in `app.js` are public identifiers, not passwords. The library is `assets/emailjs.min.js` (4.4.1). If sending fails, the page shows a code: 4xx or 5xx comes from EmailJS, 0 means the request was blocked.
 - **Live chat:** Tawk.to, loaded at the end of `index.html`.
 
 Never commit passwords, private keys or access tokens. This repository is public.

@@ -102,8 +102,13 @@
       form.reset();
       status.textContent = "Message sent. Thank you, I'll reply by email.";
     } catch (err) {
-      console.error("Contact form:", err);
-      status.textContent = "The message didn't send. Please email ops@platformedgesolutions.com instead.";
+      // The code tells what failed: 4xx or 5xx comes from EmailJS, 0 means the request was blocked
+      const code = (err && err.status) || 0;
+      console.error("Contact form:", code, (err && err.text) || err);
+      const link = document.createElement("a");
+      link.href = "mailto:ops@platformedgesolutions.com?subject=" + encodeURIComponent("Message from " + form.elements.name.value) + "&body=" + encodeURIComponent(form.elements.message.value);
+      link.textContent = "ops@platformedgesolutions.com";
+      status.append("The message didn't send (code " + code + "). Please email ", link, " instead.");
     } finally {
       button.disabled = false;
       button.textContent = "Send message";
