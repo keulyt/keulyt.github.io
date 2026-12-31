@@ -11,7 +11,7 @@ Static HTML, CSS and JavaScript on GitHub Pages. No framework, no build step.
 2. Opening and certifications
 3. Results
 4. Services
-5. From commit to production, with air-gapped platforms
+5. Air-gapped platforms
 6. Work
 7. Experience and education
 8. Contact
@@ -22,7 +22,7 @@ Static HTML, CSS and JavaScript on GitHub Pages. No framework, no build step.
 |------|---------|
 | `index.html` | All page content |
 | `styles.css` | All styling. Colours are the variables in `:root` |
-| `app.js` | Mobile menu, contact form, footer year |
+| `app.js` | Mobile menu, New Year fireworks, contact form, footer year |
 | `assets/` | Portrait, icon, link preview image, font |
 | `CNAME` | Custom domain. Do not delete |
 
@@ -34,9 +34,9 @@ Everything is in `index.html`, under a comment for each section.
 
 - **Result:** edit an `<li>` under `RESULTS`.
 - **Service:** edit an `<article>` under `SERVICES`.
-- **Project:** copy an `<li>` in a group under `WORK`.
-- **Role:** copy a dated `<li>` under `EXPERIENCE`.
-- **New Year message:** shows from December 26 to January 31 and sets the year itself.
+- **Project:** copy an `<li>` under `WORK`.
+- **Role:** copy a dated `<li>` under `EXPERIENCE`. Older roles go in the shorter `earlier` list.
+- **New Year message:** shows from December 26 to January 31 and sets the year itself. It scrolls with fireworks, has a pause button, and stays still for visitors who turn animations off.
 
 Keep copy short: one line per item, facts and outcomes only.
 
