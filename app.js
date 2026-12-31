@@ -19,7 +19,7 @@
   const bar = $("newYear");
   if (!bar.hidden) {
     const canvas = $("fireworks"), ctx = canvas.getContext("2d"), pause = $("nyPause");
-    const colours = ["#f3d28b", "#ffffff", "#ff6b6b", "#6fd49b"];
+    const colours = ["#f6d58a", "#d8dde6", "#e9b872", "#fff8ea"];
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let sparks = [], w = 0, h = 0, wait = 0, last = 0, frame = 0, visible = true;
 
